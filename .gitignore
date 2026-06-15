@@ -1,0 +1,8 @@
+# 忽略所有編譯出來的執行檔與目標檔
+*.exe
+*.o
+*.out
+
+# 忽略 VS Code 的暫存與設定資料夾
+.vscode/
+.DS_Store
